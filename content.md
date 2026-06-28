@@ -73,6 +73,16 @@ A lot of rumination is refusal to accept uncertainty, imperfection, or social ri
 
 This directly attacks the control loop.
 
+## Mindfulness of Current Emotion
+
+When you catch yourself deep in a rumination loop, shift from analyzing the content of the thought to observing the emotion underneath it.
+
+Instead of trying to solve the thought, ask: what am I actually feeling right now? Name it specifically — anxiety, embarrassment, longing, shame. Then let the feeling exist without fighting it or feeding it more thought.
+
+> "There's anxiety here. I don't need to resolve it right now. I can let it move through."
+
+This is different from Observe & Describe, which targets the thought process. This targets the emotional current driving the loop.
+
 ## What NOT To Do
 
 - Replaying conversations repeatedly
@@ -183,6 +193,16 @@ Reality: many adults are deeply lonely. Social circles naturally fragment in adu
 
 > Your current emotional state is not proof of your future.
 
+## Mindfulness of Current Emotion
+
+Loneliness often gets fused with future prediction and identity narrative. This skill brings you back to just the feeling itself — without the story.
+
+Instead of staying in the narrative ("I'll always be alone"), drop into the sensation: where is the loneliness in your body? What does it actually feel like — heaviness, hollowness, ache? Let it be there without trying to think your way out of it.
+
+> "There's a heaviness here right now. That's real. It's not permanent. I can be with it for a moment without becoming it."
+
+Emotions that are acknowledged and felt tend to move. Emotions that are avoided or argued with tend to intensify.
+
 ## Self-Soothe
 
 When loneliness becomes physically painful, use the senses. Vision: warm lighting, calming visuals, cafés, nature, ambient videos. Sound: music, ambient rain, podcasts, comforting voices. Touch: weighted blanket, hot shower, comfortable clothes. Smell/Taste: candles, coffee, cooking, warm meal, tea.
@@ -274,9 +294,17 @@ Depression worsens dramatically when basic maintenance collapses. Focus on: slee
 
 These sound "too basic," but depression is heavily physiological.
 
-## Opposite Action
+## Mindfulness of Current Emotion
 
-Depression urges staying in bed, isolation, doomscrolling, shutting down, abandoning routines. Opposite action means: showering, leaving the apartment, seeing people, exercising, creating, engaging with hobbies, maintaining structure.
+In depressive spirals, there's often a layer of meta-suffering on top of the core emotion — suffering about feeling bad, fighting the feeling, or trying to logic your way out. This skill asks you to drop below the narrative and just feel what's actually there.
+
+What is the actual emotion present? Not "life is meaningless" — that's a thought. Underneath it: is there grief? Exhaustion? Loneliness? Fear?
+
+> "There's deep exhaustion here. And some grief. That's what's actually present. Not a verdict on my future."
+
+This doesn't make the pain disappear. But it stops the secondary layer of fighting the pain from adding to it.
+
+## Opposite Action
 
 > You do not wait to feel motivated. Action often precedes emotional shift.
 
@@ -574,13 +602,17 @@ Self-validation is not self-excuse. It's acknowledging that your experience make
 - "This reaction is understandable, even if the behavior wasn't ideal."
 - "I was doing the best I could with what I had available."
 
-## What NOT To Do
+## Mindfulness of Current Emotion
 
-- Catastrophizing the moment as proof of permanent failure
-- Isolating to avoid further "exposure"
-- Ruminating on the event repeatedly
-- Seeking reassurance compulsively
-- Punishing yourself through restriction or self-criticism
+Shame is one of the hardest emotions to be present with — the instinct is to immediately escape it through self-punishment, reassurance-seeking, or shutting down. This skill asks you to pause and just feel it instead.
+
+Notice where shame lives in your body. It often shows up as heat in the face, tightness in the chest, or an urge to disappear. Acknowledge it without immediately acting on it.
+
+> "There's shame here. It's uncomfortable. It's not a fact about who I am — it's an emotion passing through."
+
+The moment you can observe shame rather than become it, you have a little more room to respond instead of react.
+
+## What NOT To Do
 
 ## Self-Talk Scripts
 
@@ -671,12 +703,17 @@ Dysregulation is dramatically worsened by poor physical maintenance. When strugg
 
 > Emotional regulation is physiologically expensive. You need fuel.
 
-## Self-Talk Scripts
+## Mindfulness of Current Emotion
 
-- "This is temporary. My nervous system is overwhelmed, not broken."
-- "I don't need to solve anything right now. I need to regulate first."
-- "This feeling will peak and pass."
-- "Physiology first, thinking second."
+Once you've done the physiological regulation work (TIPP, breathing), this skill helps you process what's left rather than suppress it.
+
+Sit with the emotion that remains after the intensity drops. Name it. Where is it in your body? What does it feel like now? You don't need to solve it — just notice it without adding more story on top.
+
+> "After the wave, there's still sadness here. That's okay. I can feel it without it taking over again."
+
+This creates a bridge between crisis regulation and actually processing the underlying emotional content.
+
+## Self-Talk Scripts
 
 ---
 
@@ -878,3 +915,140 @@ When spiraling, depression erases emotional memory. These are real:
 - Analytical intelligence that serves you when not turned inward
 
 > These are not signs of someone incapable of meaning. They are signs of someone emotionally exhausted and disconnected right now. And there's a difference.
+
+---
+
+# First Date Preparation
+emoji: 🌿
+color: #F0FDF4
+meta: Pre-date anxiety · Managing expectations · Showing up present
+triggers: Upcoming first date, Nervousness before meeting someone new, Overthinking what to say, Fear of making a bad impression, Over-idealizing before you've met, Anxiety about compatibility
+
+## Protocol
+1. **Cope Ahead** — Walk through possible scenarios: good chemistry, awkward silences, nerves, it clicking, it not clicking. Rehearse your emotional response to each. The goal isn't to script the date — it's to reduce the chance any outcome catches you off guard.
+2. **Wise Mind check-in** — Emotion mind will catastrophize or over-idealize. Logic mind will over-optimize. Wise mind says: go, be present, gather real information, don't decide anything tonight.
+3. **PLEASE — the day of** — Sleep, eat a real meal, get some movement in, limit caffeine. Your emotional baseline going into the date matters more than any conversational strategy.
+4. **Check the Facts preemptively** — Notice stories you're already telling about this person. If you've been texting a while, there's often a built-up fantasy version of them. Remind yourself you're meeting a real, unknown person — not confirming or denying a story you've already written.
+5. **Define the success condition in advance** — Decide now that showing up and being yourself is the win, not their response to you. Then actually honor that afterward.
+
+## What's Happening
+
+Pre-date anxiety usually comes from treating the date as a performance review rather than a mutual exploration. You're not auditioning — you're gathering information about whether there's genuine fit. That reframe takes a lot of pressure off.
+
+There's also often a built-up emotional investment before you've met, especially after good texting chemistry. The fantasy version of someone is always better than reality — not because reality is bad, but because fantasy has no friction.
+
+## One-Mindfully — The Most Underrated Date Skill
+
+Your analytical brain will want to monitor the conversation, assess signals, evaluate performance, and run commentary simultaneously. One-mindfully means: just be in the conversation. Listen to what they're actually saying. Let the analysis happen afterward, not during.
+
+> The goal on the date is not to perform well enough to earn something. It's to show up as yourself and find out if there's genuine mutual fit.
+
+## Mindfulness of Current Emotion
+
+Before you go, check in with what you're actually feeling. Nervous? Excited? Guarded? A mix? Acknowledge it without trying to perform your way past it.
+
+> "There's nervousness here. That makes sense. It means this matters to me. I can feel it and still go."
+
+Trying to suppress pre-date nerves often makes them louder. Naming them briefly tends to reduce their grip.
+
+## Cope Ahead — Specific Scenarios
+
+**If there's no chemistry:** That's real information, not failure. Not every person will be a match. That's the process, not a verdict on you.
+
+**If you feel nervous mid-date:** You're allowed to be nervous. You don't have to hide it. Most people find genuine nervousness more endearing than performed confidence.
+
+**If it goes really well:** Stay grounded. Enjoyment and potential are real — but you still don't know this person yet.
+
+**If you say something awkward:** Let it go. People remember emotional warmth far more than specific words.
+
+## What NOT To Do
+
+- Over-preparing specific things to say
+- Going in with a checklist of compatibility criteria
+- Monitoring their reactions for approval throughout
+- Deciding whether you like them before you've actually met
+- Replaying the date in detail immediately afterward
+- Seeking reassurance from friends before or after
+
+## Self-Talk Scripts
+
+- "My job tonight is to be present, not to perform."
+- "I'm gathering information about fit — so are they."
+- "Nervousness means I care. That's okay."
+- "I don't need to be perfect. I need to be real."
+- "Whatever happens tonight, I'll be okay."
+- "One date is one data point, not a verdict."
+
+---
+
+# Post-Date Anxiety & Rejection
+emoji: 🌙
+color: #F5F3FF
+meta: Waiting for a text back · "Did I say something wrong?" · Processing a date that went nowhere
+triggers: Waiting to hear back after a date, Silence after what felt like a good connection, Getting a "let's just be friends" message, Replaying what you said, Wondering if they liked you, Processing mutual interest that fizzled, Feeling exposed after being vulnerable
+
+## Protocol
+1. **Name what happened and what you're feeling** — *"The date is over. I'm feeling [anxious / hopeful / rejected / uncertain]. That makes sense."*
+2. **Mindfulness of Current Emotion** — Feel what's actually there without immediately analyzing it. Where is it in your body? Let it be present for a moment before you do anything else.
+3. **Check the Facts** — What objectively happened? What are you adding? Separate the event from the story you're building around it.
+4. **Don't act on urges for at least a few hours** — No double texts, no checking their social media, no seeking reassurance from multiple friends. Let the nervous system settle before you respond to anything.
+5. **Reconnect to your life** — Do something grounding that has nothing to do with dating. The date is over. You exist outside of it.
+
+## What's Happening
+
+Post-date anxiety usually comes from one of two places: either the date went well and now you're in the vulnerable position of having shown interest, or it didn't go as hoped and you're processing disappointment or rejection.
+
+Both activate the same underlying system — rejection sensitivity — because both involve uncertainty about how someone sees you.
+
+> The wait after a good date is one of the more specific forms of anxiety modern life produces. You've been present and open with someone, and now you have no control over what happens next.
+
+## Mindfulness of Current Emotion
+
+Before doing anything — analyzing, texting, seeking reassurance — just feel what's there first.
+
+If it went well: there might be excitement, hope, and vulnerability all at once. Those can coexist. You don't have to resolve them.
+
+If it went badly or you were rejected: there might be disappointment, embarrassment, or a sting of rejection. That's real. It doesn't need to be fixed immediately.
+
+> "There's [hope / disappointment / anxiety] here right now. That's a real feeling. I can be with it without acting on it."
+
+## If You're Waiting to Hear Back
+
+The silence after a good date is not data. It's silence. People have jobs, anxiety, other conversations, varying texting habits, and their own processing to do.
+
+Check the Facts: What do you actually know? That you had a date. That you haven't heard back yet. Everything else is a story.
+
+Radical Acceptance: You cannot control whether or how quickly they respond. You can control what you do with the waiting.
+
+## If There Was a Rejection or Fizzle
+
+Validate the disappointment first. It's real. You put yourself out there and it didn't go the way you hoped. That takes something.
+
+Then Check the Facts: one person wasn't the right fit. That's what dating is — a process of finding fit, which involves a lot of not-fit along the way.
+
+> "This person wasn't the right match. That's disappointing. It doesn't mean I'm unmatchable."
+
+## Opposite Action
+
+Post-date, rejection sensitivity pushes toward: obsessive replay, seeking reassurance, checking their social media, over-texting, withdrawing from dating entirely.
+
+Opposite action means: letting it settle, going about your day, not making the outcome the centerpiece of your evening, re-engaging with your actual life.
+
+## What NOT To Do
+
+- Replaying the date repeatedly looking for what went wrong
+- Checking their Instagram / activity status for signals
+- Sending a follow-up text from anxiety rather than genuine interest
+- Asking multiple friends to analyze the date with you
+- Deciding your entire romantic future based on one outcome
+- Catastrophizing silence as rejection before it actually is
+
+## Self-Talk Scripts
+
+- "The date is over. My job now is to return to my life."
+- "Silence is not rejection. It's just silence."
+- "I showed up and was real. That's the part I control."
+- "One outcome is one data point."
+- "Disappointment is allowed. It doesn't have to become a spiral."
+- "I can want to hear back and also be okay if I don't."
+- "Someone not being the right fit doesn't make me less worth knowing."
