@@ -486,6 +486,10 @@ function handleSearch(val) {
     }
   }
 
+  // Keep matching cards visible even when many sections mention the term.
+  const matchesTitle = r => r.section === 'Overview' && r.entry.title.toLowerCase().includes(q);
+  results.sort((a, b) => Number(matchesTitle(b)) - Number(matchesTitle(a)));
+
   // Deduplicate by entry+section
   const seen = new Set();
   const deduped = results.filter(r => {
