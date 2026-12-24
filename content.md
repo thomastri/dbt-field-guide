@@ -1050,8 +1050,8 @@ Opposite action means: letting it settle, going about your day, not making the o
 # Rejection After a Date
 emoji: ❤️‍🩹
 color: #FFF1F2
-meta: "I thought it went well" · Feeling rejected · Wanting to give up on dating
-triggers: Rejection after a good date, Getting a "let's just be friends" message, No second date, Feeling blindsided, Losing hope, Hopelessness, Spiraling after rejection
+meta: "I thought it went well" · Feeling seen and still rejected · Wanting to give up on dating
+triggers: Rejection after a good date, Getting a "let's just be friends" message, No second date, Feeling blindsided, Rare connection, Feeling worthless, Losing hope, Hopelessness, Spiraling after rejection
 
 ## Protocol
 1. **STOP** — Put the phone face down. Feel your feet on the floor. Take three slow breaths before you decide whether to reply.
@@ -1063,6 +1063,10 @@ triggers: Rejection after a good date, Getting a "let's just be friends" message
 
 Pick the one that sounds believable right now.
 
+- **"I felt seen and they still didn't want me. I must be worthless."** — "I let them see something important about me. They understood it. I wanted them to choose me, and it hurts that they didn't. Their choice can't measure my worth."
+- **"It's been years since I felt this. I'll never find it again."** — "It's true that this has been rare for me. I don't know when I'll feel it again. I can leave that question open tonight."
+- **"What if they chose someone better?"** — "I don't know everything that went into their decision. I can wish they'd chosen me without ranking myself against anyone else."
+- **"I shouldn't have opened up."** — "I took a chance and felt understood. That mattered to me. I can decide how much to share next time when I'm ready."
 - **"How did I get it so wrong?"** — "I know I enjoyed myself. I can trust that part. I didn't have to know how they'd feel the next day."
 - **"I feel stupid for getting excited."** — "I let myself look forward to something I wanted. I'd never call a friend stupid for that."
 - **"It was only one date. Why am I this sad?"** — "For a little while I could picture something I really want. I'm sad to let that picture go."
@@ -1073,6 +1077,9 @@ Pick the one that sounds believable right now.
 
 ## What NOT To Do
 
+- **Don't search for the person you think they chose.** When you catch yourself asking what they have that you lack, put the phone down and name the hurt underneath. "I wanted to be chosen, too."
+- **Don't replay an entire future together.** Write down one thing you experienced ("They listened without judging me") and one thing you hoped for ("I could feel that safe with them every day"). You can grieve the hope while keeping the memory.
+- **Don't make the next date a test of whether you'll ever feel this again.** Give yourself a break. When you're ready, try asking "Was there a moment I felt comfortable being myself?" Some connections grow slowly.
 - **Don't reread the conversation looking for the exact moment it changed.** Archive the thread for tonight. When the replay starts, say "I've been through this part already" and bring your attention back to one thing you can feel or hear.
 - **Don't bargain with a clear no or ask them to list your flaws.** You can leave it there. If a reply feels right, "Thanks for letting me know. Take care" is enough.
 - **Don't check their profile to see who they might like better.** Mute updates. Put the phone across the room while you shower or eat.
@@ -1080,7 +1087,27 @@ Pick the one that sounds believable right now.
 - **Don't swipe until someone makes you feel wanted or swear off dating forever tonight.** Close the app. You can take a break for as long as you need.
 - **Don't cancel every plan because you feel embarrassed.** Make one plan smaller. "I'm low on energy. Could we do coffee instead of dinner?"
 
+## When You Finally Felt Seen
+
+Sharing something painful and hearing "I know what you mean" can bring a rush of relief. For once, you didn't have to work so hard to explain yourself. Maybe you sensed that relief in them, too. You might miss the person, the ease of that conversation, and the thought that you could finally stop looking.
+
+Someone can understand a part of you deeply in one evening. Getting to know each other in everyday life takes time. You can trust what that evening meant to you and still leave room for everything you hadn't learned about each other yet.
+
+**Check the Facts** — When your mind says "That was my only chance," ask what you actually know about the past and what you're predicting about the future. Try changing "I'll never feel that again" to "I'm afraid I won't feel that again." Notice how it feels to say it that way.
+
+**Remember your part in it** — What did you do that helped the conversation feel safe? Maybe you listened carefully, asked a thoughtful question, or shared something tender. Those are things you can bring to another relationship.
+
+## A Script for Tonight
+
+> "For a little while I felt understood, and I could imagine feeling that way more often. I wanted that so much. I can let this have been special and be sad that it ended."
+
+> "I brought something to that conversation, too. I can still listen, open up, and help someone feel seen. I get to choose when I'm ready to try again."
+
+> "I'm tired of looking. I can rest. I don't have to feel hopeful tonight to leave room for hope."
+
 ## When the Sadness Gets Heavier
+
+**When sadness turns into shame** — Notice the shift from "I wish they'd wanted another date" to "I'm unlovable." Try Mindfulness of Current Emotion. Feel where the sadness sits in your body for a few breaths. If the judgments start up again, gently come back to "I liked them. I wanted more. I'm sad."
 
 **Tonight** — Let yourself be sad. If you notice "I miss what might have been" turning into "nothing in my life will ever work out," come back to the next hour. Eat something easy, wash up, or sit near someone you trust. One is enough to start.
 
